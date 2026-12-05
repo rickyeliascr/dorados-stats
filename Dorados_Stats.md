@@ -1,7 +1,7 @@
 # Dorados de Chihuahua — 2026 LMB Season Stats
 
 **Source:** [Baseball Reference team page](https://www.baseball-reference.com/register/team.cgi?id=1181cb66)
-**Last updated:** 2026-12-04 17:05 CET
+**Last updated:** 2026-12-05 16:46 CET
 **Update cadence:** Daily at 16:00 Madrid time (overwrite-in-place snapshot, via GitHub Actions)
 
 ---
